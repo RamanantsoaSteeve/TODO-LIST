@@ -1,0 +1,38 @@
+body {
+    background: linear-gradient(to right,rgb(255, 166, 0),rgb(255, 115, 0));
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+.module-1 {
+    height: 500px;
+    width: 500px;
+    background: linear-gradient(to right,rgb(0, 255, 221),rgb(0, 195, 255));
+    margin:auto;
+    border-radius: 20px;
+    box-shadow:-7px 8px 20px 1px #390f0f;
+}
+h3 {
+    color: brown;
+    font-size: 50px;
+    text-align: center;
+    padding: 10px;
+    text-shadow:-2px 2px 13px black;
+}
+input {
+    color: aqua;
+    margin-left: 4cm;
+    position: relative;
+    bottom: 0.6cm;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: orangered;
+    border: 1 solid rgb(253, 229, 8);
+    box-shadow: -2px 2px 13px black;
+
+}
+span {
+    text-align: center;
+}
+
